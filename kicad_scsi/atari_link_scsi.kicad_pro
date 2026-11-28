@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -677,7 +677,7 @@
       {
         "filename": "atari_link_scsi.kicad_sch",
         "name": "atari_link_scsi",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "ae1da9b5-1c4c-55e4-962d-5b4a759c9adb"
       }
     ],
     "used_designators": "",
@@ -686,7 +686,7 @@
   "sheets": [
     [
       "ae1da9b5-1c4c-55e4-962d-5b4a759c9adb",
-      "Root"
+      "atari_link_scsi"
     ]
   ],
   "text_variables": {},
