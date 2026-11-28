@@ -11604,6 +11604,16 @@
 		)
 		(uuid "e03ccf16-929f-58d5-9ea0-0498668ce670")
 	)
+	(label "TERMPWR"
+		(at 481.33 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8324e4d-b773-4d00-8f15-cd9bc61fe546")
+	)
 	(label "SCSI_TERMPWR"
 		(at 500.38 139.7 0)
 		(effects
