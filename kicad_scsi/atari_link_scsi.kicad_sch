@@ -8875,7 +8875,7 @@
 		)
 		(uuid "3f80e7e1-e570-5f7f-86b9-60ea75c9c8a8")
 	)
-	(text "Copy its PCB layout for the core regulator (L1 orientation, C26, C14, R3, C30) and the crystal."
+	(text "The PCB layout of the core regulator (C14, C26, L1, R3, C30) is copied from it. L1: polarity dot at pin 1."
 		(exclude_from_sim no)
 		(at 290 355 0)
 		(effects
@@ -14317,7 +14317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "atari_link_scsi:C_0402_1005Metric_VREG"
 			(at 201.93 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -28495,7 +28495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "atari_link_scsi:C_0402_1005Metric_VREG"
 			(at 171.45 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -29405,7 +29405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Abracon_AOTA-B201610S"
+		(property "Footprint" "atari_link_scsi:L_Abracon_AOTA-B201610S_Dot"
 			(at 191.77 180.34 0)
 			(hide yes)
 			(show_name no)
