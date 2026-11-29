@@ -8908,7 +8908,7 @@
 		)
 		(uuid "c4923ce1-5a42-5b9a-a444-94d89a5a1aaa")
 	)
-	(text "VERIFY BEFORE ORDERING: the DB25 pinout (Macintosh layout assumed for the TT)."
+	(text "J1 has the Macintosh DB25 SCSI pinout, the same as the TT (checked on a TT: DB3 on pin 10)."
 		(exclude_from_sim no)
 		(at 290 370 0)
 		(effects
@@ -10441,7 +10441,7 @@
 		(uuid "54da8702-64b9-58b3-81bb-8f2258d06af0")
 	)
 	(label "SWCLK"
-		(at 271.145 194.945 180)
+		(at 271.78 195.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11701,7 +11701,7 @@
 		(uuid "ee3f371c-fcf2-5d6f-858d-78c8e1a2a555")
 	)
 	(label "SWDIO"
-		(at 276.225 194.945 0)
+		(at 276.86 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11933,6 +11933,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 325.12 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 325.12 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 325.12 236.22 0)
 			(show_name no)
@@ -12087,6 +12109,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 383.54 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H150JA01D"
+			(at 383.54 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 383.54 292.1 0)
 			(show_name no)
@@ -12155,6 +12199,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 306.07 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 306.07 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 306.07 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12309,6 +12375,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 284.48 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 284.48 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
 			(at 284.48 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -12539,6 +12627,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 320.04 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 320.04 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-0710KL"
 			(at 320.04 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -12798,6 +12908,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 476.25 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07330RL"
+			(at 476.25 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to GND, e.g. Yageo YC164-JR-07330RL"
 			(at 476.25 85.09 0)
 			(hide yes)
@@ -12895,6 +13027,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 478.79 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 478.79 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 478.79 215.9 0)
 			(show_name no)
@@ -12963,6 +13117,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 275.59 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 275.59 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
 			(at 275.59 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -13431,6 +13607,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 379.73 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 379.73 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 379.73 45.72 0)
 			(show_name no)
@@ -13737,6 +13935,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 162.56 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 162.56 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 162.56 224.79 0)
 			(show_name no)
@@ -13869,7 +14089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Dsub:DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm"
+		(property "Footprint" "atari_link_scsi:DSUB-9_Socket_Horizontal_Wurth_618009231121"
 			(at 524.51 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -13881,6 +14101,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 524.51 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 524.51 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "618009231121"
 			(at 524.51 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -14070,6 +14312,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 379.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 379.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 379.73 109.22 0)
 			(show_name no)
@@ -14224,6 +14488,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
+			(at 411.48 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Open drain drivers. Must be 74LVT125."
 			(at 411.48 81.28 0)
 			(hide yes)
@@ -14329,6 +14615,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 201.93 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 201.93 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R60J475ME47D"
 			(at 201.93 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14645,6 +14953,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 490.22 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07220RL"
+			(at 490.22 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to TERMPWR, e.g. Yageo YC164-JR-07220RL"
 			(at 490.22 52.07 0)
 			(hide yes)
@@ -14732,6 +15062,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 370.84 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 370.84 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
 			(at 370.84 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14857,6 +15209,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 490.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07220RL"
+			(at 490.22 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to TERMPWR, e.g. Yageo YC164-JR-07220RL"
 			(at 490.22 69.85 0)
 			(hide yes)
@@ -14944,6 +15318,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 490.22 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 490.22 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07220RL"
 			(at 490.22 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15127,6 +15523,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Winbond"
+			(at 309.88 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W25Q128JVSIQ"
+			(at 309.88 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 309.88 246.38 0)
 			(show_name no)
@@ -15223,6 +15641,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 294.64 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCP1117ST33T3G"
+			(at 294.64 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 294.64 287.02 0)
 			(show_name no)
@@ -15294,6 +15734,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 417.83 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 417.83 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
 			(at 417.83 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -15448,6 +15910,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 142.24 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 142.24 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 142.24 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -15992,6 +16476,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 264.16 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07470RL"
+			(at 264.16 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 264.16 166.37 0)
 			(show_name no)
@@ -16247,7 +16753,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 273.685 194.945 0)
+		(at 274.32 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16257,7 +16763,7 @@
 		(dnp no)
 		(uuid "334d43fe-afb1-5540-9773-d8e43f65ebae")
 		(property "Reference" "#PWR036"
-			(at 269.875 194.945 0)
+			(at 270.51 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16268,7 +16774,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 273.685 199.771 90)
+			(at 274.32 200.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16278,7 +16784,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 273.685 194.945 0)
+			(at 274.32 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16289,7 +16795,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.685 194.945 0)
+			(at 274.32 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16300,7 +16806,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 273.685 194.945 0)
+			(at 274.32 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16364,6 +16870,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 411.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
 			(at 411.48 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -16565,6 +17093,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 93.98 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 93.98 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 93.98 224.79 0)
 			(show_name no)
@@ -16633,6 +17183,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 83.82 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 83.82 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 83.82 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -17405,6 +17977,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 327.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT245BDWR"
+			(at 327.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Bus inputs, B to A. Must be 74LVT245."
 			(at 327.66 125.73 0)
 			(hide yes)
@@ -17614,6 +18208,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 156.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 156.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 156.21 180.34 0)
 			(show_name no)
@@ -17683,6 +18299,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 495.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 495.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300211121"
 			(at 495.3 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -17902,7 +18540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Dsub:DSUB-25_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm"
+		(property "Footprint" "atari_link_scsi:DSUB-25_Socket_Horizontal_Wurth_618025231121"
 			(at 532.13 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -17914,6 +18552,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 532.13 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 532.13 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "618025231121"
 			(at 532.13 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -18065,6 +18725,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 478.79 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 478.79 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
 			(at 478.79 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -18381,6 +19063,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
+			(at 411.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Open drain drivers. Must be 74LVT125."
 			(at 411.48 124.46 0)
 			(hide yes)
@@ -18648,6 +19352,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 369.57 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H150JA01D"
+			(at 369.57 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 369.57 292.1 0)
 			(show_name no)
@@ -18878,6 +19604,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 476.25 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07330RL"
+			(at 476.25 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to GND, e.g. Yageo YC164-JR-07330RL"
 			(at 476.25 52.07 0)
 			(hide yes)
@@ -18975,6 +19723,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 311.15 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 311.15 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 311.15 199.39 0)
 			(show_name no)
@@ -19043,6 +19813,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 447.04 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 447.04 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-0710KL"
 			(at 447.04 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -19226,6 +20018,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 467.36 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 467.36 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 467.36 191.77 0)
 			(show_name no)
@@ -19294,6 +20108,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 104.14 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 104.14 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 104.14 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -19610,6 +20446,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
+			(at 411.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Open drain drivers. Must be 74LVT125."
 			(at 411.48 109.22 0)
 			(hide yes)
@@ -19715,6 +20573,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 476.25 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 476.25 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07330RL"
 			(at 476.25 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -20506,6 +21386,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 114.3 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 114.3 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 114.3 224.79 0)
 			(show_name no)
@@ -21116,6 +22018,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 367.03 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0727RL"
+			(at 367.03 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 367.03 242.57 0)
 			(show_name no)
@@ -21260,6 +22184,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 411.48 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
 			(at 411.48 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -21766,6 +22712,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 132.08 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 132.08 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 132.08 224.79 0)
 			(show_name no)
@@ -21834,6 +22802,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 370.84 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 370.84 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
 			(at 370.84 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -21959,6 +22949,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 275.59 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "434133025816"
+			(at 275.59 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Wurth 434133025816, as in the reference design"
 			(at 275.59 251.46 0)
 			(hide yes)
@@ -22028,6 +23040,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 365.76 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 365.76 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "693072010801"
 			(at 365.76 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -22290,6 +23324,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 304.8 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
+			(at 304.8 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 304.8 290.83 0)
 			(show_name no)
@@ -22434,6 +23490,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 474.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 474.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MF-MSMF050-2"
 			(at 474.98 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -22817,6 +23895,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Raspberry Pi"
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RP2350B"
 			(at 76.2 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -23294,6 +24394,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 204.47 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 204.47 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 204.47 224.79 0)
 			(show_name no)
@@ -23362,6 +24484,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 184.15 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 184.15 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 184.15 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -23755,6 +24899,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 337.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 337.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 337.82 38.1 0)
 			(show_name no)
@@ -23975,6 +25141,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 172.72 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 172.72 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 172.72 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -24215,6 +25403,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 463.55 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS14"
+			(at 463.55 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Schottky 1A 40V, SMA (DO-214AC)"
 			(at 463.55 139.7 0)
 			(hide yes)
@@ -24294,6 +25504,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 367.03 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0727RL"
+			(at 367.03 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 367.03 245.11 0)
 			(show_name no)
@@ -24362,6 +25594,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 478.79 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 478.79 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
 			(at 478.79 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -24592,6 +25846,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 337.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 337.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
 			(at 337.82 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -24984,6 +26260,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 448.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-0710KL"
+			(at 448.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "e.g. Yageo YC164-JR-0710KL"
 			(at 448.31 52.07 0)
 			(hide yes)
@@ -25233,6 +26531,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 490.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07220RL"
+			(at 490.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to TERMPWR, e.g. Yageo YC164-JR-07220RL"
 			(at 490.22 85.09 0)
 			(hide yes)
@@ -25406,6 +26726,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 304.8 190.5 0)
 			(show_name no)
@@ -25474,6 +26816,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 275.59 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 275.59 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
 			(at 275.59 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -25638,6 +27002,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 490.22 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07220RL"
+			(at 490.22 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to TERMPWR, e.g. Yageo YC164-JR-07220RL"
 			(at 490.22 115.57 0)
 			(hide yes)
@@ -25725,6 +27111,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 389.89 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 389.89 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
 			(at 389.89 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -26041,6 +27449,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Abracon"
+			(at 377.19 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ABM8-272-T3"
+			(at 377.19 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Abracon ABM8-272-T3"
 			(at 377.19 288.29 0)
 			(hide yes)
@@ -26278,6 +27708,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 194.31 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 194.31 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 194.31 224.79 0)
 			(show_name no)
@@ -26356,6 +27808,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 271.78 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "150060RS75000"
+			(at 271.78 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 271.78 166.37 0)
 			(show_name no)
@@ -26424,6 +27898,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 485.14 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 485.14 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
 			(at 485.14 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -26588,6 +28084,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 476.25 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07330RL"
+			(at 476.25 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "SCSI termination to GND, e.g. Yageo YC164-JR-07330RL"
 			(at 476.25 100.33 0)
 			(hide yes)
@@ -26675,6 +28193,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 304.8 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 304.8 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
 			(at 304.8 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -26839,6 +28379,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 314.96 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
+			(at 314.96 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 314.96 290.83 0)
 			(show_name no)
@@ -26993,6 +28555,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 156.21 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R60J475ME47D"
+			(at 156.21 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 156.21 191.77 0)
 			(show_name no)
@@ -27062,6 +28646,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 382.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 382.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "10103594-0001LF"
 			(at 382.27 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -27306,6 +28912,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 327.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 327.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT245BDWR"
 			(at 327.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -27829,6 +29457,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
+			(at 411.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Open drain drivers. Must be 74LVT125."
 			(at 411.48 95.25 0)
 			(hide yes)
@@ -28010,6 +29660,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 152.4 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 152.4 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
 			(at 152.4 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -28402,6 +30074,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
+			(at 411.48 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Open drain drivers. Must be 74LVT125."
 			(at 411.48 143.51 0)
 			(hide yes)
@@ -28507,6 +30201,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 171.45 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 171.45 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R60J475ME47D"
 			(at 171.45 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -28697,7 +30413,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 273.685 189.865 90)
+		(at 274.32 190.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28707,7 +30423,7 @@
 		(dnp yes)
 		(uuid "f2c359ed-31bc-5ee4-a4bc-c36e82e2c539")
 		(property "Reference" "J5"
-			(at 270.764 186.944 90)
+			(at 271.399 187.579 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28717,7 +30433,7 @@
 			)
 		)
 		(property "Value" "SWD"
-			(at 275.59 186.944 90)
+			(at 276.225 187.579 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28727,7 +30443,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 273.685 189.865 0)
+			(at 274.32 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28738,7 +30454,29 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.685 189.865 0)
+			(at 274.32 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 274.32 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300311121"
+			(at 274.32 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28749,7 +30487,7 @@
 			)
 		)
 		(property "Description" "Same pin order as the Raspberry Pi debug connector"
-			(at 273.685 189.865 0)
+			(at 274.32 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28896,6 +30634,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 476.25 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 476.25 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "YC164-JR-07330RL"
 			(at 476.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -29307,6 +31067,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 448.31 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX3232ECDR"
+			(at 448.31 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 448.31 226.06 0)
 			(show_name no)
@@ -29427,6 +31209,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Abracon"
+			(at 191.77 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AOTA-B201610S3R3-101-T"
+			(at 191.77 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Abracon AOTA-B201610S3R3-101-T, polarity matters"
 			(at 191.77 180.34 0)
 			(hide yes)
@@ -29496,6 +31300,28 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 411.48 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 411.48 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVT125DR"
 			(at 411.48 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -29773,6 +31599,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 124.46 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E104KE14D"
+			(at 124.46 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 124.46 224.79 0)
 			(show_name no)
@@ -29829,7 +31677,7 @@
 		)
 		(uuid "e651aa11-c312-4175-80b9-b8d6897cf66c")
 	)
-(symbol
+	(symbol
 		(lib_id "Device:R")
 		(at 115.57 134.62 0)
 		(unit 1)
@@ -29882,6 +31730,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 115.57 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 115.57 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Fit when the RS-232 parts (U1, J2) are not mounted"
 			(at 115.57 134.62 0)
 			(show_name no)
@@ -29907,7 +31777,7 @@
 			)
 		)
 	)
-(symbol
+	(symbol
 		(lib_id "power:GND")
 		(at 115.57 138.43 0)
 		(unit 1)
