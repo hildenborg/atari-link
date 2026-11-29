@@ -5,7 +5,7 @@ The [wiki](https://github.com/hildenborg/atari-link/wiki) is recommended for dee
 
 ## Hardware
 The hardware is designed in KiCad and the project can be found in the "kicad" directory.  
-It is designed to be "easy" to build by hand, and the wiki have more information about that.
+The ACSI version is designed to be "easy" to build by hand, and the wiki have more information about that.
 
 ## Firmware
 The hardware is based around the Raspberry Pico and the formware source is in the "firmware" directory.  
@@ -13,6 +13,7 @@ The project is dependent on a submodule, so do not forget to do `git submodule i
 
 ## SCSI variant
 There is also a design for the SCSI port of the Atari TT, in the "kicad_scsi" directory, built around an RP2350B. It is not yet built or tested; see the [wiki page](https://github.com/hildenborg/atari-link/wiki/ScsiVariant).  
+Unlike the ACSI version, the SCSI variant is not designed to be built by hand. It is designed to be cheap to manufacture: a small 4-layer board with surface mount parts on one side, meant to be ordered assembled from a PCB manufacturer.  
 The firmware for it is built from the same source with `cmake -B build_scsi -DATARI_LINK_VARIANT=SCSI`.
 
 ## Setup
