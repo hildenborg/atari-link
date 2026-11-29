@@ -11,7 +11,7 @@
 ; Both programs first pull the number of bytes - 1, so the state machine never
 ; asserts REQ for more bytes than the C++ code has asked for.
 
-.define PUBLIC ACK_PIN 18
+.define PUBLIC ACK_PIN 20
 
 ; Target to initiator (DATA IN, STATUS, MESSAGE IN).
 ; Every byte is a 32 bit word in the TX fifo, with the parity bit in bit 8.

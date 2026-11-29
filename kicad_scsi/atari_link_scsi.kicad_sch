@@ -9161,11 +9161,11 @@
 		(uuid "b43aa288-3417-5782-9423-7ebc528d0173")
 	)
 	(no_connect
-		(at 495.3 118.11)
+		(at 495.3 54.61)
 		(uuid "b91326aa-9582-519d-a086-10181f9aa73a")
 	)
 	(no_connect
-		(at 495.3 115.57)
+		(at 495.3 100.33)
 		(uuid "da208893-dc99-5a46-aca3-e882887019b6")
 	)
 	(no_connect
@@ -9177,7 +9177,7 @@
 		(uuid "e9694b30-03e8-5898-8ffa-7f4af2082769")
 	)
 	(no_connect
-		(at 481.33 118.11)
+		(at 481.33 54.61)
 		(uuid "eb7eebab-bcfa-5c72-96db-56c8c16adfdf")
 	)
 	(no_connect
@@ -9197,7 +9197,7 @@
 		(uuid "fd2362d7-71a0-5862-865c-3d6344587594")
 	)
 	(no_connect
-		(at 481.33 115.57)
+		(at 481.33 100.33)
 		(uuid "fd93a164-8de0-54d4-9172-a968286ed737")
 	)
 	(wire
@@ -9770,7 +9770,7 @@
 		)
 		(uuid "02d24247-e38d-5527-979e-75bca11b4a25")
 	)
-	(label "~{CD_OE}"
+	(label "~{REQ_OE}"
 		(at 101.6 80.01 0)
 		(effects
 			(font
@@ -9850,7 +9850,7 @@
 		)
 		(uuid "0ae35644-8e1b-5c29-ae19-8d19bbc1ce39")
 	)
-	(label "~{SCSI_DB5}"
+	(label "~{SCSI_DB1}"
 		(at 495.3 67.31 180)
 		(effects
 			(font
@@ -9900,7 +9900,7 @@
 		)
 		(uuid "10bac4fe-551e-5db1-a548-461309693a75")
 	)
-	(label "~{SCSI_DB2}"
+	(label "~{SCSI_ACK}"
 		(at 481.33 52.07 180)
 		(effects
 			(font
@@ -9960,7 +9960,7 @@
 		)
 		(uuid "1652e6c2-6be6-5cb3-a097-fbc4c64abc0b")
 	)
-	(label "~{REQ_OE}"
+	(label "~{BSY_OE}"
 		(at 443.23 46.99 270)
 		(effects
 			(font
@@ -9980,7 +9980,7 @@
 		)
 		(uuid "1952a91c-c418-5390-b282-7494be95cb18")
 	)
-	(label "~{SCSI_DB6}"
+	(label "~{SCSI_DB2}"
 		(at 481.33 69.85 180)
 		(effects
 			(font
@@ -10090,7 +10090,7 @@
 		)
 		(uuid "26c36c77-d6cc-5c54-86a6-7726c928bb8b")
 	)
-	(label "~{SCSI_MSG}"
+	(label "~{SCSI_BSY}"
 		(at 495.3 95.25 180)
 		(effects
 			(font
@@ -10140,7 +10140,7 @@
 		)
 		(uuid "2a5fc9c9-8d55-5bbd-93da-4ae6e6cc9210")
 	)
-	(label "~{SCSI_IO}"
+	(label "~{SCSI_DB4}"
 		(at 481.33 110.49 180)
 		(effects
 			(font
@@ -10180,7 +10180,7 @@
 		)
 		(uuid "3020380d-9408-541d-b161-dcab62c3bb2a")
 	)
-	(label "~{SCSI_ACK}"
+	(label "~{SCSI_CD}"
 		(at 495.3 85.09 180)
 		(effects
 			(font
@@ -10230,7 +10230,7 @@
 		)
 		(uuid "3d648877-2038-5162-999b-253a65380c26")
 	)
-	(label "~{SCSI_DB1}"
+	(label "~{SCSI_ATN}"
 		(at 481.33 49.53 180)
 		(effects
 			(font
@@ -10240,7 +10240,7 @@
 		)
 		(uuid "3e6f6244-d5bf-55a3-b36a-fdab78d05f22")
 	)
-	(label "~{SCSI_DB0}"
+	(label "~{SCSI_RST}"
 		(at 481.33 46.99 180)
 		(effects
 			(font
@@ -10280,7 +10280,7 @@
 		)
 		(uuid "4216f62c-89c7-51fc-89a2-92aee3a18dd6")
 	)
-	(label "~{SCSI_DB5}"
+	(label "~{SCSI_DB1}"
 		(at 481.33 67.31 180)
 		(effects
 			(font
@@ -10300,7 +10300,7 @@
 		)
 		(uuid "42b5b31d-5e58-5510-b146-4c138ebcdd4d")
 	)
-	(label "~{SCSI_DB4}"
+	(label "~{SCSI_DB0}"
 		(at 481.33 64.77 180)
 		(effects
 			(font
@@ -10310,7 +10310,7 @@
 		)
 		(uuid "454e06fc-ffe1-5035-b1f7-c720d995f5c5")
 	)
-	(label "~{SCSI_DB0}"
+	(label "~{SCSI_RST}"
 		(at 495.3 46.99 180)
 		(effects
 			(font
@@ -10340,7 +10340,7 @@
 		)
 		(uuid "4a9510e0-42c2-52c6-8f2f-623ab905c062")
 	)
-	(label "~{SCSI_DB7}"
+	(label "~{SCSI_DB3}"
 		(at 495.3 72.39 180)
 		(effects
 			(font
@@ -10370,7 +10370,7 @@
 		)
 		(uuid "4e3ad8ae-66b5-57b4-b8e7-9c6efaadabfd")
 	)
-	(label "~{SCSI_SEL}"
+	(label "~{SCSI_ACK}"
 		(at 340.36 118.11 0)
 		(effects
 			(font
@@ -10390,7 +10390,7 @@
 		)
 		(uuid "4e738c98-65ce-5a45-b858-df3a57bdd70c")
 	)
-	(label "~{SCSI_BSY}"
+	(label "~{SCSI_DB5}"
 		(at 481.33 113.03 180)
 		(effects
 			(font
@@ -10430,7 +10430,7 @@
 		)
 		(uuid "5238cddf-a2ce-5291-aa08-598c8986a2df")
 	)
-	(label "~{SCSI_REQ}"
+	(label "~{SCSI_DBP}"
 		(at 481.33 102.87 180)
 		(effects
 			(font
@@ -10480,7 +10480,7 @@
 		)
 		(uuid "5997e632-37a1-55f4-b3b4-51781f60657a")
 	)
-	(label "~{SCSI_DB1}"
+	(label "~{SCSI_ATN}"
 		(at 495.3 49.53 180)
 		(effects
 			(font
@@ -10490,7 +10490,7 @@
 		)
 		(uuid "59f64970-ad28-5aa6-b6f5-f65252d568b2")
 	)
-	(label "~{BSY_OE}"
+	(label "~{CD_OE}"
 		(at 101.6 74.93 0)
 		(effects
 			(font
@@ -10510,7 +10510,7 @@
 		)
 		(uuid "5a68a5f5-f3a2-5b51-a6f7-254f51d64fe2")
 	)
-	(label "~{SCSI_DB7}"
+	(label "~{SCSI_DB3}"
 		(at 481.33 72.39 180)
 		(effects
 			(font
@@ -10560,7 +10560,7 @@
 		)
 		(uuid "61dc58c6-d9f8-52d3-b9f6-5ca6112af806")
 	)
-	(label "~{SCSI_ACK}"
+	(label "~{SCSI_RST}"
 		(at 340.36 113.03 0)
 		(effects
 			(font
@@ -10580,8 +10580,8 @@
 		)
 		(uuid "664a6fac-926c-5de7-bb41-613b13707c9e")
 	)
-	(label "~{SCSI_CD}"
-		(at 495.3 100.33 180)
+	(label "~{SCSI_DB6}"
+		(at 495.3 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10590,7 +10590,7 @@
 		)
 		(uuid "666c1f20-16ca-5706-8e21-e3471e42da7f")
 	)
-	(label "~{REQ_OE}"
+	(label "~{BSY_OE}"
 		(at 101.6 72.39 0)
 		(effects
 			(font
@@ -10600,7 +10600,7 @@
 		)
 		(uuid "66732fd7-910c-5f17-9027-8fdd9b26974b")
 	)
-	(label "~{SCSI_RST}"
+	(label "~{SCSI_IO}"
 		(at 495.3 87.63 180)
 		(effects
 			(font
@@ -10640,8 +10640,8 @@
 		)
 		(uuid "6b4a5b44-9e12-5a64-9765-11b26fa125b1")
 	)
-	(label "~{SCSI_DB3}"
-		(at 495.3 54.61 180)
+	(label "~{SCSI_DB7}"
+		(at 495.3 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10660,7 +10660,7 @@
 		)
 		(uuid "6c8d32fe-ef75-55e1-a613-c7fd7dbee210")
 	)
-	(label "~{SCSI_RST}"
+	(label "~{SCSI_BSY}"
 		(at 340.36 120.65 0)
 		(effects
 			(font
@@ -10710,7 +10710,7 @@
 		)
 		(uuid "6ed71f69-3818-5180-bbf9-25e3c64361b3")
 	)
-	(label "~{CD_OE}"
+	(label "~{REQ_OE}"
 		(at 411.48 87.63 90)
 		(effects
 			(font
@@ -10730,7 +10730,7 @@
 		)
 		(uuid "71177b74-49ed-5d97-9c35-39d3aeee0c53")
 	)
-	(label "~{SCSI_DBP}"
+	(label "~{SCSI_REQ}"
 		(at 481.33 80.01 180)
 		(effects
 			(font
@@ -10770,7 +10770,7 @@
 		)
 		(uuid "7b1f2fcf-0f91-5eca-9cce-c46636658847")
 	)
-	(label "~{SCSI_MSG}"
+	(label "~{SCSI_BSY}"
 		(at 481.33 95.25 180)
 		(effects
 			(font
@@ -10800,7 +10800,7 @@
 		)
 		(uuid "7f4ba9a3-f587-5106-a459-d52b7ccedc27")
 	)
-	(label "~{SCSI_REQ}"
+	(label "~{SCSI_DBP}"
 		(at 495.3 102.87 180)
 		(effects
 			(font
@@ -10820,7 +10820,7 @@
 		)
 		(uuid "8025e502-cc62-5b70-8d10-1858adc5d6c2")
 	)
-	(label "~{BSY_IN}"
+	(label "~{SEL_IN}"
 		(at 101.6 100.33 0)
 		(effects
 			(font
@@ -10900,8 +10900,8 @@
 		)
 		(uuid "888f0958-a9c3-5603-ac56-a9599402e8f0")
 	)
-	(label "~{SCSI_DB3}"
-		(at 481.33 54.61 180)
+	(label "~{SCSI_DB7}"
+		(at 481.33 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10920,7 +10920,7 @@
 		)
 		(uuid "8a12df54-f33a-5f6c-b7ff-192da175aa78")
 	)
-	(label "~{ACK_IN}"
+	(label "~{RST_IN}"
 		(at 101.6 90.17 0)
 		(effects
 			(font
@@ -11010,7 +11010,7 @@
 		)
 		(uuid "94f028dc-bfd8-5b2d-9c2f-eb41e4a901ae")
 	)
-	(label "~{RST_IN}"
+	(label "~{BSY_IN}"
 		(at 314.96 120.65 180)
 		(effects
 			(font
@@ -11030,7 +11030,7 @@
 		)
 		(uuid "95d69d90-38fb-5c69-96de-577598cf8c15")
 	)
-	(label "~{BSY_OE}"
+	(label "~{CD_OE}"
 		(at 445.77 46.99 270)
 		(effects
 			(font
@@ -11050,7 +11050,7 @@
 		)
 		(uuid "9a4cbff1-1fb9-541d-ab9d-6ee2e1e1585d")
 	)
-	(label "~{SCSI_ATN}"
+	(label "~{SCSI_MSG}"
 		(at 481.33 82.55 180)
 		(effects
 			(font
@@ -11090,7 +11090,7 @@
 		)
 		(uuid "9d87fa85-eb5f-5429-bdc5-c5ed2f336d90")
 	)
-	(label "~{SCSI_CD}"
+	(label "~{SCSI_REQ}"
 		(at 419.1 81.28 0)
 		(effects
 			(font
@@ -11120,7 +11120,7 @@
 		)
 		(uuid "a372b8f1-429d-5898-a6c1-90e96d7af59c")
 	)
-	(label "~{SCSI_DB4}"
+	(label "~{SCSI_DB0}"
 		(at 495.3 64.77 180)
 		(effects
 			(font
@@ -11140,7 +11140,7 @@
 		)
 		(uuid "a405ce43-34a5-58f0-9128-80d822b99e3c")
 	)
-	(label "~{SCSI_RST}"
+	(label "~{SCSI_IO}"
 		(at 481.33 87.63 180)
 		(effects
 			(font
@@ -11180,7 +11180,7 @@
 		)
 		(uuid "a7269c1b-03df-5ba6-ad52-c5d2446972a7")
 	)
-	(label "~{RST_IN}"
+	(label "~{BSY_IN}"
 		(at 101.6 97.79 0)
 		(effects
 			(font
@@ -11200,7 +11200,7 @@
 		)
 		(uuid "a7ffeb88-3631-5365-ba9b-643967a32a86")
 	)
-	(label "~{REQ_OE}"
+	(label "~{BSY_OE}"
 		(at 411.48 45.72 90)
 		(effects
 			(font
@@ -11320,7 +11320,7 @@
 		)
 		(uuid "bad79f4b-791b-52a8-877c-119163f8d5a8")
 	)
-	(label "~{BSY_OE}"
+	(label "~{CD_OE}"
 		(at 411.48 59.69 90)
 		(effects
 			(font
@@ -11350,7 +11350,7 @@
 		)
 		(uuid "c135a7d8-bf52-5ff3-8177-2ad5bdbe587d")
 	)
-	(label "~{BSY_IN}"
+	(label "~{SEL_IN}"
 		(at 314.96 123.19 180)
 		(effects
 			(font
@@ -11380,7 +11380,7 @@
 		)
 		(uuid "c2770140-4849-5474-a867-81ec8192fd7d")
 	)
-	(label "~{ACK_IN}"
+	(label "~{RST_IN}"
 		(at 314.96 113.03 180)
 		(effects
 			(font
@@ -11390,7 +11390,7 @@
 		)
 		(uuid "c418d56c-7590-5b13-9b8c-3fe530a79a12")
 	)
-	(label "~{SCSI_DB6}"
+	(label "~{SCSI_DB2}"
 		(at 495.3 69.85 180)
 		(effects
 			(font
@@ -11420,7 +11420,7 @@
 		)
 		(uuid "c9f5de75-4983-5696-9706-4bdb475b903a")
 	)
-	(label "~{SCSI_BSY}"
+	(label "~{SCSI_DB5}"
 		(at 495.3 113.03 180)
 		(effects
 			(font
@@ -11430,7 +11430,7 @@
 		)
 		(uuid "cb30e367-b6d2-5ab3-bfd2-ed186705bf8c")
 	)
-	(label "~{SCSI_REQ}"
+	(label "~{SCSI_BSY}"
 		(at 419.1 39.37 0)
 		(effects
 			(font
@@ -11510,8 +11510,8 @@
 		)
 		(uuid "d1ccf443-c3f6-51cd-9f25-8a6a3e098dcc")
 	)
-	(label "~{SCSI_CD}"
-		(at 481.33 100.33 180)
+	(label "~{SCSI_DB6}"
+		(at 481.33 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11570,7 +11570,7 @@
 		)
 		(uuid "dcf362fc-69f9-59d1-a64d-12b5c3264571")
 	)
-	(label "~{SCSI_BSY}"
+	(label "~{SCSI_SEL}"
 		(at 340.36 123.19 0)
 		(effects
 			(font
@@ -11630,7 +11630,7 @@
 		)
 		(uuid "e4a2915a-7776-5f5f-bd9d-af47832198fa")
 	)
-	(label "~{SCSI_ATN}"
+	(label "~{SCSI_MSG}"
 		(at 495.3 82.55 180)
 		(effects
 			(font
@@ -11650,7 +11650,7 @@
 		)
 		(uuid "e6f504fd-058e-5dde-b3da-8ea48777060e")
 	)
-	(label "~{SCSI_BSY}"
+	(label "~{SCSI_CD}"
 		(at 419.1 53.34 0)
 		(effects
 			(font
@@ -11690,7 +11690,7 @@
 		)
 		(uuid "ec308922-f4b5-57a4-9205-ef263eb443a0")
 	)
-	(label "~{SEL_IN}"
+	(label "~{ACK_IN}"
 		(at 101.6 95.25 0)
 		(effects
 			(font
@@ -11740,7 +11740,7 @@
 		)
 		(uuid "f2bcd260-f113-5dfb-89a9-507d00e32ef9")
 	)
-	(label "~{SCSI_IO}"
+	(label "~{SCSI_DB4}"
 		(at 495.3 110.49 180)
 		(effects
 			(font
@@ -11750,7 +11750,7 @@
 		)
 		(uuid "f2ebeb47-2bb5-5072-9672-502a6ba7779a")
 	)
-	(label "~{SCSI_ACK}"
+	(label "~{SCSI_CD}"
 		(at 481.33 85.09 180)
 		(effects
 			(font
@@ -11760,7 +11760,7 @@
 		)
 		(uuid "f37c4af9-96af-5546-90a5-17ace6fedeb3")
 	)
-	(label "~{CD_OE}"
+	(label "~{REQ_OE}"
 		(at 450.85 46.99 270)
 		(effects
 			(font
@@ -11840,7 +11840,7 @@
 		)
 		(uuid "f9d1c654-4bfb-5905-bdd7-db097a7d8af6")
 	)
-	(label "~{SCSI_DB2}"
+	(label "~{SCSI_ACK}"
 		(at 495.3 52.07 180)
 		(effects
 			(font
@@ -11850,7 +11850,7 @@
 		)
 		(uuid "fb190a9a-30bd-585d-866a-cde937a772b7")
 	)
-	(label "~{SCSI_DBP}"
+	(label "~{SCSI_REQ}"
 		(at 495.3 80.01 180)
 		(effects
 			(font
@@ -11860,7 +11860,7 @@
 		)
 		(uuid "fd81f9b3-7218-53a9-b899-9178fafba7a6")
 	)
-	(label "~{SEL_IN}"
+	(label "~{ACK_IN}"
 		(at 314.96 118.11 180)
 		(effects
 			(font

@@ -27,21 +27,23 @@
 // Data and DBP go through a 74LVT245 (DB0-7) and a 74LVT125 (DBP).
 #define PIN_SCSI_DB0		2	// DB0-DB7 are 2-9
 #define PIN_SCSI_DBP		10	// 74LVT125 /OE, low asserts DBP
-// 74LVT125 /OE, low asserts the bus signal
-#define PIN_SCSI_REQ		11
-#define PIN_SCSI_BSY_OUT	12
-#define PIN_SCSI_MSG		13
-#define PIN_SCSI_CD			14
-#define PIN_SCSI_IO			15
+// 74LVT125 /OE, low asserts the bus signal.
+// The gates are chosen to give short tracks to the SCSI connector, so these are not in alphabetical order.
+#define PIN_SCSI_BSY_OUT	11	// U5
+#define PIN_SCSI_CD			12	// U5
+#define PIN_SCSI_MSG		13	// U5
+#define PIN_SCSI_REQ		14	// U5
+#define PIN_SCSI_IO			15	// U6
 // Data bus 74LVT245 control
 #define PIN_SCSI_DATA_DIR	16	// High: Pico drives the bus. Low: Pico reads the bus.
 #define PIN_SCSI_DATA_OE	17	// Low enables the 74LVT245
-// Bus inputs through a 74LVT245, low when asserted
-#define PIN_SCSI_ACK		18
+// Bus inputs through a 74LVT245, low when asserted.
+// The 74LVT245 channels are in the same order as the SCSI connector pins, so these are not in alphabetical order.
+#define PIN_SCSI_RST		18
 #define PIN_SCSI_ATN		19
-#define PIN_SCSI_SEL		20
-#define PIN_SCSI_RST		21
-#define PIN_SCSI_BSY_IN		22
+#define PIN_SCSI_ACK		20	// Also ACK_PIN in scsi/scsi_bus.pio
+#define PIN_SCSI_BSY_IN		21
+#define PIN_SCSI_SEL		22
 #define PIN_SCSI_DBP_IN		24
 
 #else // ACSI variant (RP2040 Pico)
