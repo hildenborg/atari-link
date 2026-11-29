@@ -34,6 +34,11 @@
 #define _PID_MAP(itf, n)  ( (CFG_TUD_##itf) << (n) )
 #define USB_PID           (0x4000 | _PID_MAP(CDC, 0) | _PID_MAP(MSC, 1) | _PID_MAP(HID, 2) | \
                            _PID_MAP(MIDI, 3) | _PID_MAP(VENDOR, 4) )
+// Product id when the CDC (serial) interface is left out. It must differ from USB_PID for the reason above.
+#define USB_PID_NO_CDC    (USB_PID & ~_PID_MAP(CDC, 0))
+
+// Set before tusb_init(). False on boards without the RS-232 parts: then only the mass storage interface is reported.
+bool usb_cdc_enabled = true;
 
 //--------------------------------------------------------------------+
 // Device Descriptors
@@ -63,11 +68,35 @@ tusb_desc_device_t const desc_device =
     .bNumConfigurations = 0x01
 };
 
+// Mass storage only, no IAD needed.
+tusb_desc_device_t const desc_device_no_cdc =
+{
+    .bLength            = sizeof(tusb_desc_device_t),
+    .bDescriptorType    = TUSB_DESC_DEVICE,
+    .bcdUSB             = 0x0200,
+
+    .bDeviceClass       = 0x00,
+    .bDeviceSubClass    = 0x00,
+    .bDeviceProtocol    = 0x00,
+
+    .bMaxPacketSize0    = CFG_TUD_ENDPOINT0_SIZE,
+
+    .idVendor           = 0xCafe,
+    .idProduct          = USB_PID_NO_CDC,
+    .bcdDevice          = 0x0100,
+
+    .iManufacturer      = 0x01,
+    .iProduct           = 0x02,
+    .iSerialNumber      = 0x03,
+
+    .bNumConfigurations = 0x01
+};
+
 // Invoked when received GET DEVICE DESCRIPTOR
 // Application return pointer to descriptor
 uint8_t const * tud_descriptor_device_cb(void)
 {
-  return (uint8_t const *) &desc_device;
+  return (uint8_t const *) (usb_cdc_enabled ? &desc_device : &desc_device_no_cdc);
 }
 
 //--------------------------------------------------------------------+
@@ -126,6 +155,15 @@ uint8_t const desc_fs_configuration[] =
   TUD_MSC_DESCRIPTOR(ITF_NUM_MSC, 5, EPNUM_MSC_OUT, EPNUM_MSC_IN, 64),
 };
 
+// Without the CDC interface: mass storage is interface 0.
+#define CONFIG_NO_CDC_TOTAL_LEN    (TUD_CONFIG_DESC_LEN + TUD_MSC_DESC_LEN)
+
+uint8_t const desc_fs_configuration_no_cdc[] =
+{
+  TUD_CONFIG_DESCRIPTOR(1, 1, 0, CONFIG_NO_CDC_TOTAL_LEN, TUSB_DESC_CONFIG_ATT_REMOTE_WAKEUP, 100),
+  TUD_MSC_DESCRIPTOR(0, 5, EPNUM_MSC_OUT, EPNUM_MSC_IN, 64),
+};
+
 #if TUD_OPT_HIGH_SPEED
 uint8_t const desc_hs_configuration[] =
 {
@@ -137,6 +175,12 @@ uint8_t const desc_hs_configuration[] =
 
   // Interface number, string index, EP Out & EP In address, EP size
   TUD_MSC_DESCRIPTOR(ITF_NUM_MSC, 5, EPNUM_MSC_OUT, EPNUM_MSC_IN, 512),
+};
+
+uint8_t const desc_hs_configuration_no_cdc[] =
+{
+  TUD_CONFIG_DESCRIPTOR(1, 1, 0, CONFIG_NO_CDC_TOTAL_LEN, TUSB_DESC_CONFIG_ATT_REMOTE_WAKEUP, 100),
+  TUD_MSC_DESCRIPTOR(0, 5, EPNUM_MSC_OUT, EPNUM_MSC_IN, 512),
 };
 #endif
 
@@ -150,10 +194,12 @@ uint8_t const * tud_descriptor_configuration_cb(uint8_t index)
 
 #if TUD_OPT_HIGH_SPEED
   // Although we are highspeed, host may be fullspeed.
-  return (tud_speed_get() == TUSB_SPEED_HIGH) ?  desc_hs_configuration : desc_fs_configuration;
-#else
-  return desc_fs_configuration;
+  if (tud_speed_get() == TUSB_SPEED_HIGH)
+  {
+    return usb_cdc_enabled ? desc_hs_configuration : desc_hs_configuration_no_cdc;
+  }
 #endif
+  return usb_cdc_enabled ? desc_fs_configuration : desc_fs_configuration_no_cdc;
 }
 
 //--------------------------------------------------------------------+

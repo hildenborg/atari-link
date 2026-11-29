@@ -13,6 +13,10 @@
 #define PIN_UART_CTS	46
 #define PIN_UART_RTS	47
 
+// Optional 0 ohm resistor R11 from this pin to GND, fitted when the RS-232 parts (U1, J2) are left off.
+// Read with the internal pull-up: low means there is no serial port.
+#define PIN_NO_RS232	34
+
 // SD-Card, SPI0
 #define PIN_SD_MISO		36
 #define PIN_SD_CS		37

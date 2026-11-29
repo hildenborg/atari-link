@@ -24,7 +24,11 @@ public:
 	void WriteHexToUsb(uint32_t val, int len) {}
 	#endif
 	void SendAndReceive(void);
+	bool HasUart(void) const { return m_has_uart; }
 private:
+	static bool DetectUart(void);
+
+	bool m_has_uart;
 	char m_serialToUsb[SERIAL_BUFFER_LEN];
 	int m_s2u_len;
 	int m_u2s_len;

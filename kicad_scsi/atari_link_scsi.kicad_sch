@@ -9185,10 +9185,6 @@
 		(uuid "ebf1c466-991c-57a2-b10e-ecedb08984d8")
 	)
 	(no_connect
-		(at 101.6 130.81)
-		(uuid "f122d96c-6213-50a5-95ab-4acba72a680b")
-	)
-	(no_connect
 		(at 340.36 130.81)
 		(uuid "f3a82f04-4f7c-58d4-af84-5cd749ffbef6")
 	)
@@ -28708,7 +28704,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f2c359ed-31bc-5ee4-a4bc-c36e82e2c539")
 		(property "Reference" "J5"
 			(at 270.764 186.944 90)
@@ -29797,6 +29793,191 @@
 			(project "atari_link_scsi"
 				(path "/ae1da9b5-1c4c-55e4-962d-5b4a759c9adb"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 130.81) (xy 115.57 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d61f7f9a-d44b-4e57-bae4-8e24b4203763")
+	)
+	(label "NO_RS232"
+		(at 104.14 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38c35cfc-91f2-4990-aea6-9a22ea5ea1bf")
+	)
+	(text "R11 (0R, not fitted by default): fit it when the RS-232 parts\n(U1, C1-C5, J2) are left off. It pulls GPIO34 low, and the\nfirmware then leaves the UART off. GPIO34 uses the internal pull-up."
+		(exclude_from_sim no)
+		(at 104.14 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e651aa11-c312-4175-80b9-b8d6897cf66c")
+	)
+(symbol
+		(lib_id "Device:R")
+		(at 115.57 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "eb0ffcc6-be03-4bb6-90df-02d4495f3ba1")
+		(property "Reference" "R11"
+			(at 118.11 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 118.11 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 115.57 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fit when the RS-232 parts (U1, J2) are not mounted"
+			(at 115.57 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1386964-9ce6-4df2-b561-f1e53f4c6e18")
+		)
+		(pin "2"
+			(uuid "736952bf-c2a5-4419-af58-3839b93af5f6")
+		)
+		(instances
+			(project "atari_link_scsi"
+				(path "/ae1da9b5-1c4c-55e4-962d-5b4a759c9adb"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 115.57 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c970a263-3efd-44ef-a512-883cdea4ea61")
+		(property "Reference" "#PWR153"
+			(at 115.57 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab907696-8980-4268-87cb-3c0655600687")
+		)
+		(instances
+			(project "atari_link_scsi"
+				(path "/ae1da9b5-1c4c-55e4-962d-5b4a759c9adb"
+					(reference "#PWR153")
 					(unit 1)
 				)
 			)

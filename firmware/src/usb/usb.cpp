@@ -15,9 +15,13 @@ static uint32_t blink_interval_ms = BLINK_NOT_MOUNTED;
 void cdc_task(void);
 void led_blinking_task(void);
 
+extern "C" bool usb_cdc_enabled;	// usb_descriptors.c
+
 void InitUSB(DriveInterface *drives)
 {
 	SetDiskImages(drives);
+	// Only report the serial interface when there is a serial port to bridge to.
+	usb_cdc_enabled = Serial::self->HasUart();
 	board_init();
 	tusb_init();
 }
@@ -69,7 +73,7 @@ void tud_resume_cb(void)
 //--------------------------------------------------------------------+
 void cdc_task(void)
 {
-	if ( tud_cdc_connected() )
+	if ( usb_cdc_enabled && tud_cdc_connected() )
 	{
 		Serial::self->SendAndReceive();
 		tud_cdc_write_flush();
