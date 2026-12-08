@@ -43,6 +43,12 @@
 
 // Sectors per DMA chunk. Two chunk buffers are used, so SD card access
 // for one chunk overlaps the ACSI transfer of the other.
+// While the Atari sends sector data, the state machine runs at this clock divider, so it samples each
+// byte 50-80 ns after ACK falls instead of 16-24 ns. With full speed sampling, an STE (C025913-38 DMA
+// chip, TF536 68030 card) delivered the first byte after each FIFO refill too late, and the first byte
+// of every 16-byte block was written wrong.
+#define ACSI_WRITE_CLKDIV	4
+
 #define CHUNK_SECTORS	32
 #define CHUNK_WORDS		(CHUNK_SECTORS * LOGICAL_BLOCK / 4)
 
@@ -506,8 +512,11 @@ uint32_t Acsi::Command_0A(void)
 		m_errorCode = WRITE_PROTECTED;
 		return statusByte;
 	}
+	pio_sm_set_clkdiv(PIO_ACSI, SM_ACSI, ACSI_WRITE_CLKDIV);	// Sample the bytes later, see ACSI_WRITE_CLKDIV.
 	PioPut(num * LOGICAL_BLOCK); // Read num blocks from Atari
-	if (ReceiveSectorsFromAtari(pos, num) && !m_reset)
+	bool received = ReceiveSectorsFromAtari(pos, num);
+	pio_sm_set_clkdiv(PIO_ACSI, SM_ACSI, 1);
+	if (received && !m_reset)
 	{
 		statusByte = 0;
 	}
@@ -634,8 +643,11 @@ uint32_t Acsi::Command_2a(void)
 		return statusByte;
 	}
 
+	pio_sm_set_clkdiv(PIO_ACSI, SM_ACSI, ACSI_WRITE_CLKDIV);	// Sample the bytes later, see ACSI_WRITE_CLKDIV.
 	PioPut(num * LOGICAL_BLOCK); // Read num blocks from Atari
-	if (ReceiveSectorsFromAtari(pos, num) && !m_reset)
+	bool received = ReceiveSectorsFromAtari(pos, num);
+	pio_sm_set_clkdiv(PIO_ACSI, SM_ACSI, 1);
+	if (received && !m_reset)
 	{
 		statusByte = 0;
 	}
